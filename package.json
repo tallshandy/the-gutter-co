@@ -1,0 +1,23 @@
+{
+  "name": "the-gutter-co",
+  "version": "1.0.0",
+  "main": "quote-form.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tallshandy/the-gutter-co.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tallshandy/the-gutter-co/issues"
+  },
+  "homepage": "https://github.com/tallshandy/the-gutter-co#readme",
+  "description": "",
+  "devDependencies": {
+    "sharp": "^0.34.5"
+  }
+}

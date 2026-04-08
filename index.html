@@ -5,26 +5,99 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Gutter Co. | Built Tough. Gutters Done Right. | Oklahoma City</title>
   <meta name="description" content="Oklahoma City's premier gutter installation, repair, cleaning & guard specialists. 15+ years, 1,200+ homes. Free quotes. Call 405-538-9422." />
+  <meta name="keywords" content="gutter installation Oklahoma City, gutter repair OKC, gutter cleaning Oklahoma City, gutter guards OKC, seamless gutters Oklahoma City, gutter company OKC metro, gutter services Edmond Norman Moore Yukon" />
+  <meta property="og:title" content="The Gutter Co. | Built Tough. Gutters Done Right. | Oklahoma City" />
+  <meta property="og:description" content="Oklahoma City's premier gutter installation, repair, cleaning & guard specialists. 15+ years, 1,200+ homes. Free quotes." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="logo-with-slogan.png" />
+  <link rel="icon" type="image/png" href="logo-with-slogan.png" />
+  <link rel="canonical" href="https://thegutterco.services/" />
+  <!-- Preload hero image for LCP performance -->
+  <link rel="preload" as="image" href="images/hero-bg-neighborhood.webp"
+        imagesrcset="images/hero-bg-neighborhood-800.webp 800w, images/hero-bg-neighborhood-1600.webp 1600w, images/hero-bg-neighborhood.webp 2400w"
+        imagesizes="100vw"
+        type="image/webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "The Gutter Co.",
+    "description": "Oklahoma City's premier gutter installation, repair, cleaning & guard specialists.",
+    "telephone": "405-538-9422",
+    "email": "sales@thegutterco.services",
+    "url": "https://thegutterco.services",
+    "areaServed": [
+      {"@type": "City", "name": "Oklahoma City", "sameAs": "https://en.wikipedia.org/wiki/Oklahoma_City"},
+      {"@type": "City", "name": "Edmond"},
+      {"@type": "City", "name": "Norman"},
+      {"@type": "City", "name": "Moore"},
+      {"@type": "City", "name": "Yukon"},
+      {"@type": "City", "name": "The Village"},
+      {"@type": "City", "name": "Nichols Hills"}
+    ],
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Oklahoma City",
+      "addressRegion": "OK"
+    },
+    "openingHours": "Mo-Fr 08:00-17:00",
+    "priceRange": "$$",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5.0",
+      "reviewCount": "1200"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Gutter Services",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gutter Installation"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gutter Guards"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gutter Cleaning"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Gutter Repair"}}
+      ]
+    }
+  }
+  </script>
 </head>
 <body>
 
   <!-- NAV -->
   <header class="nav" id="nav">
     <div class="nav__inner container">
-      <a href="#hero" class="nav__logo">
+      <a href="index.html" class="nav__logo">
         <img src="logo-with-slogan.png" alt="The Gutter Co." />
       </a>
       <nav class="nav__links" id="navLinks">
-        <a href="#services">Services</a>
-        <a href="#why-us">Why Us</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#reviews">Reviews</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact" class="nav__cta btn btn--primary">Free Quote</a>
+        <div class="nav__dropdown">
+          <a href="#" class="nav__dropdown-toggle">Services <span class="nav__arrow">▾</span></a>
+          <div class="nav__dropdown-menu">
+            <a href="services/gutter-installation.html">Gutter Installation</a>
+            <a href="services/gutter-guards.html">Gutter Guards</a>
+            <a href="services/gutter-cleaning.html">Gutter Cleaning</a>
+            <a href="services/gutter-repair.html">Gutter Repair</a>
+          </div>
+        </div>
+        <div class="nav__dropdown">
+          <a href="#" class="nav__dropdown-toggle">Service Areas <span class="nav__arrow">▾</span></a>
+          <div class="nav__dropdown-menu">
+            <a href="service-areas/oklahoma-city.html">Oklahoma City</a>
+            <a href="service-areas/edmond.html">Edmond</a>
+            <a href="service-areas/norman.html">Norman</a>
+            <a href="service-areas/moore.html">Moore</a>
+            <a href="service-areas/yukon.html">Yukon</a>
+            <a href="service-areas/the-village.html">The Village</a>
+            <a href="service-areas/nichols-hills.html">Nichols Hills</a>
+          </div>
+        </div>
+        <a href="about.html">About</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="faq.html">FAQ</a>
+        <a href="quote.html" class="nav__cta btn btn--primary">Free Quote</a>
       </nav>
       <button class="nav__burger" id="burger" aria-label="Toggle menu">
         <span></span><span></span><span></span>
@@ -100,7 +173,7 @@
           <h3 class="service-card__title">Gutter Installation</h3>
           <p class="service-card__desc">Seamless 5" &amp; 6" K-style and half-round gutters cut on-site for a perfect fit. Interior/exterior hangers and round downspouts included.</p>
           <div class="service-card__price">From <strong>$6</strong>/linear ft</div>
-          <a href="#contact" class="service-card__link">Get a Quote →</a>
+          <a href="services/gutter-installation.html" class="service-card__link">Learn More →</a>
         </div>
 
         <div class="service-card service-card--featured reveal">
@@ -111,7 +184,7 @@
           <h3 class="service-card__title">Gutter Guards</h3>
           <p class="service-card__desc">Protective covers engineered to block leaves and debris while keeping water flowing — dramatically reducing cleaning frequency.</p>
           <div class="service-card__price">From <strong>$5.50</strong>/linear ft</div>
-          <a href="#contact" class="service-card__link">Get a Quote →</a>
+          <a href="services/gutter-guards.html" class="service-card__link">Learn More →</a>
         </div>
 
         <div class="service-card reveal">
@@ -121,7 +194,7 @@
           <h3 class="service-card__title">Gutter Cleaning</h3>
           <p class="service-card__desc">Complete debris removal, downspout flushing and flow checks. Twice-yearly service to maintain peak performance year-round.</p>
           <div class="service-card__price">Custom Quote</div>
-          <a href="#contact" class="service-card__link">Get a Quote →</a>
+          <a href="services/gutter-cleaning.html" class="service-card__link">Learn More →</a>
         </div>
 
         <div class="service-card reveal">
@@ -131,7 +204,7 @@
           <h3 class="service-card__title">Gutter Repair</h3>
           <p class="service-card__desc">Same-day fixes for sagging, leaking, or detached gutters. Fast response time means no long-term water damage to your foundation or siding.</p>
           <div class="service-card__price">Custom Quote</div>
-          <a href="#contact" class="service-card__link">Get a Quote →</a>
+          <a href="services/gutter-repair.html" class="service-card__link">Learn More →</a>
         </div>
 
       </div>
@@ -145,6 +218,28 @@
         <div class="section__tag reveal">Why The Gutter Co.</div>
         <h2 class="section__title reveal">Oklahoma City's Most <span class="text--accent">Trusted</span> Gutter Team</h2>
         <p class="why-us__body reveal">Since 2008 we've been protecting homes across the OKC metro. Every job — big or small — gets the same commitment to quality, on-time delivery, and honest pricing with no surprise charges.</p>
+
+        <figure class="content-image reveal" style="margin-bottom:32px;">
+          <picture>
+            <source type="image/webp"
+              srcset="images/before-after-gutter-600.webp 600w,
+                      images/before-after-gutter-900.webp 900w,
+                      images/before-after-gutter.webp 1400w"
+              sizes="(max-width: 768px) 100vw, 560px" />
+            <img
+              src="images/before-after-gutter.jpg"
+              srcset="images/before-after-gutter-600.jpg 600w,
+                      images/before-after-gutter-900.jpg 900w,
+                      images/before-after-gutter.jpg 1400w"
+              sizes="(max-width: 768px) 100vw, 560px"
+              alt="Before and after: old sagging gutters replaced with new seamless aluminum gutters on an OKC home"
+              width="1400" height="865"
+              loading="lazy"
+              decoding="async" />
+          </picture>
+          <figcaption>Before &amp; after — new seamless gutters installed in a single day.</figcaption>
+        </figure>
+
         <div class="why-us__list">
           <div class="why-item reveal">
             <div class="why-item__icon">✓</div>
@@ -175,7 +270,7 @@
             </div>
           </div>
         </div>
-        <a href="#contact" class="btn btn--primary reveal">Schedule Free Inspection</a>
+        <a href="quote.html" class="btn btn--primary reveal">Schedule Free Inspection</a>
       </div>
       <div class="why-us__visual reveal">
         <div class="visual-card">
@@ -494,19 +589,22 @@
       <div class="footer__col">
         <h4>Services</h4>
         <ul>
-          <li><a href="#services">Gutter Installation</a></li>
-          <li><a href="#services">Gutter Guards</a></li>
-          <li><a href="#services">Gutter Cleaning</a></li>
-          <li><a href="#services">Gutter Repair</a></li>
+          <li><a href="services/gutter-installation.html">Gutter Installation</a></li>
+          <li><a href="services/gutter-guards.html">Gutter Guards</a></li>
+          <li><a href="services/gutter-cleaning.html">Gutter Cleaning</a></li>
+          <li><a href="services/gutter-repair.html">Gutter Repair</a></li>
         </ul>
       </div>
       <div class="footer__col">
-        <h4>Company</h4>
+        <h4>Service Areas</h4>
         <ul>
-          <li><a href="#why-us">About Us</a></li>
-          <li><a href="#reviews">Testimonials</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="service-areas/oklahoma-city.html">Oklahoma City</a></li>
+          <li><a href="service-areas/edmond.html">Edmond</a></li>
+          <li><a href="service-areas/norman.html">Norman</a></li>
+          <li><a href="service-areas/moore.html">Moore</a></li>
+          <li><a href="service-areas/yukon.html">Yukon</a></li>
+          <li><a href="service-areas/the-village.html">The Village</a></li>
+          <li><a href="service-areas/nichols-hills.html">Nichols Hills</a></li>
         </ul>
       </div>
       <div class="footer__col">

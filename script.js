@@ -17,12 +17,27 @@ burger.addEventListener('click', () => {
   document.body.style.overflow = navLinks.classList.contains('open') ? 'hidden' : '';
 });
 
-// Close mobile nav on link click
-navLinks.querySelectorAll('a').forEach(link => {
+// Close mobile nav on link click (skip dropdown toggles)
+navLinks.querySelectorAll('a:not(.nav__dropdown-toggle)').forEach(link => {
   link.addEventListener('click', () => {
     burger.classList.remove('open');
     navLinks.classList.remove('open');
     document.body.style.overflow = '';
+  });
+});
+
+// Mobile dropdown toggles
+document.querySelectorAll('.nav__dropdown-toggle').forEach(toggle => {
+  toggle.addEventListener('click', function(e) {
+    if (window.innerWidth <= 768) {
+      e.preventDefault();
+      const dd = this.closest('.nav__dropdown');
+      // Close other dropdowns
+      document.querySelectorAll('.nav__dropdown.open').forEach(d => {
+        if (d !== dd) d.classList.remove('open');
+      });
+      dd.classList.toggle('open');
+    }
   });
 });
 
@@ -60,14 +75,15 @@ document.querySelectorAll('.faq-item__q').forEach(btn => {
 const floatingCta = document.getElementById('floatingCta');
 const heroSection = document.getElementById('hero');
 
-const ctaObserver = new IntersectionObserver(([entry]) => {
-  floatingCta.style.transform = entry.isIntersecting ? 'translateY(100%)' : 'translateY(0)';
-  floatingCta.style.transition = 'transform 0.3s ease';
-}, { threshold: 0.1 });
+if (floatingCta && heroSection) {
+  const ctaObserver = new IntersectionObserver(([entry]) => {
+    floatingCta.style.transform = entry.isIntersecting ? 'translateY(100%)' : 'translateY(0)';
+    floatingCta.style.transition = 'transform 0.3s ease';
+  }, { threshold: 0.1 });
 
-// Init hidden on mobile
-floatingCta.style.transform = 'translateY(100%)';
-ctaObserver.observe(heroSection);
+  floatingCta.style.transform = 'translateY(100%)';
+  ctaObserver.observe(heroSection);
+}
 
 // ---- Smooth scroll for anchor links ----
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -86,18 +102,20 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 const form = document.getElementById('contactForm');
 const formSuccess = document.getElementById('formSuccess');
 
-form.addEventListener('submit', (e) => {
-  e.preventDefault();
-  const btn = form.querySelector('button[type="submit"]');
-  btn.textContent = 'Sending...';
-  btn.disabled = true;
+if (form && formSuccess) {
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const btn = form.querySelector('button[type="submit"]');
+    btn.textContent = 'Sending...';
+    btn.disabled = true;
 
-  // Simulate submission (replace with real endpoint)
-  setTimeout(() => {
-    form.style.display = 'none';
-    formSuccess.classList.add('visible');
-  }, 1200);
-});
+    // Simulate submission (replace with real endpoint)
+    setTimeout(() => {
+      form.style.display = 'none';
+      formSuccess.classList.add('visible');
+    }, 1200);
+  });
+}
 
 // ---- Animated counters on stats ----
 function animateCounter(el, target, suffix = '') {
